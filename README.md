@@ -23,7 +23,13 @@ shivanshsharma629752@gmail.com
 ## Holopin badges
 <img src="https://holopin.me/shivanshx7"> 
 
-<!--
+## Featured
+<img width="200" height="200" alt="WOCS-badge-Photoroom" src="https://github.com/user-attachments/assets/a42b7aa6-582b-48a8-9a16-9dca7dd4ef25" />
+
+<img height="200"  alt="1797582678511" src="https://github.com/user-attachments/assets/419fa6d2-cb3a-4e91-a745-417d638a89da" />
+
+<img  height="200" alt="1797523827402" src="https://github.com/user-attachments/assets/b83b7ed6-2df7-46da-82b9-afb6ff34577a" />
+
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
